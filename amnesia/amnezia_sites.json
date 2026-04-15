@@ -1,0 +1,170 @@
+[
+    {
+        "hostname": "yandex.ru",
+        "ip": "5.255.255.77"
+    },
+    {
+        "hostname": "*.yandex.ru",
+        "ip": "5.255.255.77"
+    },
+    {
+        "hostname": "ya.ru",
+        "ip": "5.255.255.242"
+    },
+    {
+        "hostname": "*.ya.ru",
+        "ip": "5.255.255.242"
+    },
+    {
+        "hostname": "pay.yandex.ru",
+        "ip": "87.250.250.167"
+    },
+    {
+        "hostname": "*.pay.yandex.ru",
+        "ip": "87.250.250.167"
+    },
+    {
+        "hostname": "vk.com",
+        "ip": "87.240.129.133"
+    },
+    {
+        "hostname": "*.vk.com",
+        "ip": "87.240.129.133"
+    },
+    {
+        "hostname": "vk.ru",
+        "ip": "87.240.129.133"
+    },
+    {
+        "hostname": "*.vk.ru",
+        "ip": "87.240.129.133"
+    },
+    {
+        "hostname": "mail.ru",
+        "ip": "89.221.239.1"
+    },
+    {
+        "hostname": "*.mail.ru",
+        "ip": "89.221.239.1"
+    },
+    {
+        "hostname": "kinopoisk.ru",
+        "ip": "213.180.199.9"
+    },
+    {
+        "hostname": "*.kinopoisk.ru",
+        "ip": "213.180.199.9"
+    },
+    {
+        "hostname": "rutube.ru",
+        "ip": "109.238.90.239"
+    },
+    {
+        "hostname": "*.rutube.ru",
+        "ip": "109.238.90.239"
+    },
+    {
+        "hostname": "ozon.ru",
+        "ip": "185.73.193.68"
+    },
+    {
+        "hostname": "*.ozon.ru",
+        "ip": "185.73.193.68"
+    },
+    {
+        "hostname": "wildberries.ru",
+        "ip": "185.62.202.2"
+    },
+    {
+        "hostname": "*.wildberries.ru",
+        "ip": "185.62.202.2"
+    },
+    {
+        "hostname": "avito.ru",
+        "ip": "176.114.120.24"
+    },
+    {
+        "hostname": "*.avito.ru",
+        "ip": "176.114.120.24"
+    },
+    {
+        "hostname": "lamoda.ru",
+        "ip": "81.161.98.78"
+    },
+    {
+        "hostname": "*.lamoda.ru",
+        "ip": "81.161.98.78"
+    },
+    {
+        "hostname": "vkusvill.ru",
+        "ip": "178.248.232.221"
+    },
+    {
+        "hostname": "*.vkusvill.ru",
+        "ip": "178.248.232.221"
+    },
+    {
+        "hostname": "samokat.ru",
+        "ip": "109.238.88.243"
+    },
+    {
+        "hostname": "*.samokat.ru",
+        "ip": "109.238.88.243"
+    },
+    {
+        "hostname": "gosuslugi.ru",
+        "ip": "213.59.253.7"
+    },
+    {
+        "hostname": "*.gosuslugi.ru",
+        "ip": "213.59.253.7"
+    },
+    {
+        "hostname": "mos.ru",
+        "ip": "212.11.151.58"
+    },
+    {
+        "hostname": "*.mos.ru",
+        "ip": "212.11.151.58"
+    },
+    {
+        "hostname": "nalog.gov.ru",
+        "ip": "37.220.164.100"
+    },
+    {
+        "hostname": "*.nalog.gov.ru",
+        "ip": "37.220.164.100"
+    },
+    {
+        "hostname": "nalog.ru",
+        "ip": "37.220.164.100"
+    },
+    {
+        "hostname": "*.nalog.ru",
+        "ip": "37.220.164.100"
+    },
+    {
+        "hostname": "pravo.gov.ru",
+        "ip": "95.173.147.130"
+    },
+    {
+        "hostname": "*.pravo.gov.ru",
+        "ip": "95.173.147.130"
+    },
+    {
+        "hostname": "regulation.gov.ru",
+        "ip": "82.202.191.141"
+    },
+    {
+        "hostname": "*.regulation.gov.ru",
+        "ip": "82.202.191.141"
+    },
+    {
+        "hostname": "lknpd.nalog.ru",
+        "ip": "213.24.64.181"
+    },
+    {
+        "hostname": "*.lknpd.nalog.ru",
+        "ip": "213.24.64.181"
+    }
+]
